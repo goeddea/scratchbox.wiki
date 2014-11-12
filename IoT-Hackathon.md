@@ -1,6 +1,6 @@
 ## WAMP - messaging from Tessel to anywhere
 
-WAMP allows application components to communicate across devices and languages, including Tessel, NodeJS, the browser, Python, C#, Objective-C, C++, Java, PHP and Erlang! WAMP is a protocol which provides both the RPC and PubSub messaging pattern, so that any component can offer procedures for remote calling, call procedures, subscribe to topics and publish to them. WAMP is an open protocol, and there are open source implementations for a lot of languages.
+WAMP allows application components to **communicate across devices and languages**, including Tessel, NodeJS, the browser, Python, C#, Objective-C, C++, Java, PHP and Erlang! WAMP is a protocol which provides both the **RPC and PubSub** messaging pattern, so that any component can offer procedures for remote calling, call procedures, subscribe to topics and publish to them. WAMP is an open protocol, and there are open source implementations for a lot of languages.
 
 ## WAMP server for the IoT Hackathon
 
@@ -15,6 +15,8 @@ http://crossbar-test.cloudapp.net
 ```
 
 To connect, below is boilerplate code & setup instructions for NodeJS and the browser. Copy & paste this - the only thing you need to individualize is the realm, see below:
+
+## NodeJS
 
 For NodeJS, you need to have the `autobahn` npm package installed.
 
@@ -54,6 +56,8 @@ connection.onclose = function (reason, details) {
 connection.open();
 ```
 
+## Browser
+
 For a browser, you need to include [AutobahnJS](https://autobahn.s3.amazonaws.com/autobahnjs/latest/autobahn.js) in your HTML - either (for development purposes only) from the S3 link or local.
 
 ```
@@ -90,6 +94,7 @@ connection.onclose = function (reason, details) {
 connection.open();
 ```
 
+## Tessel (?)
 
 (untested)
 The `autobahn` npm package does not seem to run on Tessel. 
