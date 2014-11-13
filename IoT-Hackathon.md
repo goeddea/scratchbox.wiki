@@ -121,7 +121,7 @@ For other languages, see the documentation or ask one of us (we're the guys with
 
 Realms are routing domains - messages are only transmitted within a single realm. We've set up several realms for the IoT hackaton. Pick one and replace 'myRealm' in the above code snippets with it. Then check the realm so that nobody else picks it.
 
-* [ ] `ms_iot_hack_01`
+* [x] `ms_iot_hack_01`
 * [ ] `ms_iot_hack_02`
 * [ ] `ms_iot_hack_03`
 * [ ] `ms_iot_hack_04`
