@@ -6,12 +6,16 @@ WAMP allows application components to **communicate across devices and languages
 
 All WAMP messages are transmitted via a WAMP router. For the Microsoft IoT Hackathon we've set up an instance of Crossbar.io, an open source WAMP router, which you can use.
 
+## Example code
+
+You can find the full working code for a WAMP-on-Tessel, written during a Microsoft IoT hackathon,  on [GitHub](https://github.com/crossbario/crossbardemo/tree/master/crossbardemo/crossbardemo/iot/tessel/alarmapp), and use this as a basis for your hacking.
+
 ## Connecting to the WAMP router
 
 Crossbar.io is reachable under
 
 ```
-http://crossbar-test.cloudapp.net
+wss://demo.crossbar.io
 ```
 
 To connect, below is boilerplate code & setup instructions for NodeJS and the browser. Copy & paste this - the only thing you need to individualize is the realm, see below:
@@ -26,7 +30,7 @@ var autobahn = require('autobahn');
 // the WAMP connection to the Router
 //
 var connection = new autobahn.Connection({
-   url: "ws://crossbar-test.cloudapp.net/ws",
+   url: "wss://demo.crossbar.io/ws",
    realm: "replace_with_your_realm"
 });
 
@@ -66,7 +70,7 @@ For a browser, you need to include [AutobahnJS](https://autobahn.s3.amazonaws.co
 // the WAMP connection to the Router
 //
 var connection = new autobahn.Connection({
-   url: "ws://crossbar-test.cloudapp.net/ws",
+   url: "wss://demo.crossbar.io/ws",
    realm: "replace_with_your_realm"
 });
 
@@ -115,7 +119,7 @@ var autobahn = require('wamp-tessel');
 // the WAMP connection to the Router
 //
 var connection = new autobahn.Connection({
-   url: "ws://crossbar-test.cloudapp.net/ws",
+   url: "wss://demo.crossbar.io/ws",
    realm: "replace_with_your_realm"
 });
 
@@ -147,30 +151,14 @@ connection.open();
 
 ## Other languages
 
-For other languages, see the documentation or ask one of us (we're the guys with the Crossbar.io T-shirts).
-
+For other languages, see the [documentation](http://crossbar.io/docs/).
 
 ## Picking a realm
 
-Realms are routing domains - messages are only transmitted within a single realm. We've set up several realms for the IoT hackaton. Pick one and replace 'myRealm' in the above code snippets with it. Then check the realm so that nobody else picks it.
+Realms are routing domains - messages are only transmitted within a single realm. Use an alphanumeric string to replace "replace_with_your_realm".
 
-* [x] `ms_iot_hack_01`
-* [ ] `ms_iot_hack_02`
-* [ ] `ms_iot_hack_03`
-* [ ] `ms_iot_hack_04`
-* [ ] `ms_iot_hack_05`
-* [ ] `ms_iot_hack_06`
-* [ ] `ms_iot_hack_07`
-* [ ] `ms_iot_hack_08`
-* [ ] `ms_iot_hack_09`
-* [ ] `ms_iot_hack_10`
-* [ ] `ms_iot_hack_11`
-* [ ] `ms_iot_hack_12`
-* [ ] `ms_iot_hack_13`
-* [ ] `ms_iot_hack_14`
-* [ ] `ms_iot_hack_15`
-* [ ] `ms_iot_hack_16`
+## Links
 
-## Questions?
-
-Talk to Tobias or Alex (the guys with the Crossbar.io shirts).  
+[Crossbar.io documentation](http://crossbar.io/docs/)
+[AutobahnJS documentation](http://autobahn.ws/js/)
+[Tessel Alarm App](https://github.com/crossbario/crossbardemo/tree/master/crossbardemo/crossbardemo/iot/tessel/alarmapp) -created during a hackathon. Uses an acceleromter and camera module, has a browser frontend and a Python backend.
