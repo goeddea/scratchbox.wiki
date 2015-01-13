@@ -159,6 +159,6 @@ Realms are routing domains - messages are only transmitted within a single realm
 
 ## Links
 
-[Crossbar.io documentation](http://crossbar.io/docs/)
-[AutobahnJS documentation](http://autobahn.ws/js/)
-[Tessel Alarm App](https://github.com/crossbario/crossbardemo/tree/master/crossbardemo/crossbardemo/iot/tessel/alarmapp) -created during a hackathon. Uses an acceleromter and camera module, has a browser frontend and a Python backend.
+* [Crossbar.io documentation](http://crossbar.io/docs/)
+* [AutobahnJS documentation](http://autobahn.ws/js/)
+* [Tessel Alarm App](https://github.com/crossbario/crossbardemo/tree/master/crossbardemo/crossbardemo/iot/tessel/alarmapp) -created during a hackathon. Uses an acceleromter and camera module, has a browser frontend and a Python backend.
